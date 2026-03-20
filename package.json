@@ -1,13 +1,10 @@
 {
-  "name": "@shelf-widgets/clock",
+  "name": "@beneubank/shelf-widget-clock",
   "version": "1.0.0",
-  "description": "Shows current time and date",
+  "description": "Clock widget for Shelf - shows time and date",
   "main": "src/index.jsx",
-  "files": ["src"],
-  "keywords": ["shelf", "shelf-widget", "clock"],
-  "author": "Ben Eubank",
-  "license": "MIT",
   "peerDependencies": {
     "react": ">=18"
-  }
+  },
+  "license": "MIT"
 }
