@@ -1,0 +1,13 @@
+{
+  "name": "@shelf-widgets/clock",
+  "version": "1.0.0",
+  "description": "Shows current time and date",
+  "main": "src/index.jsx",
+  "files": ["src"],
+  "keywords": ["shelf", "shelf-widget", "clock"],
+  "author": "Ben Eubank",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
